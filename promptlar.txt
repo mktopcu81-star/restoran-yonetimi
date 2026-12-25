@@ -366,4 +366,4 @@ rezervasyon yapılırken seçtiğimiz masa deil admin panelinde farklı masa gö
 
 7. PROMPT:
 
-Kullanıcının rezerve ettiği masa admin tarafında yönetim panelinde onaylandıktan sonra masalar bölümünde dolu görünmüyor.Bunun düzeltilmesi gerekiyor
+zKullanıcının rezerve ettiği masa admin tarafında yönetim panelinde onaylandıktan sonra masalar bölümünde dolu görünmüyor.Bunun düzeltilmesi gerekiyor
